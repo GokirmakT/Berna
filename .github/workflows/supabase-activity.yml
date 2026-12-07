@@ -2,7 +2,7 @@ name: Supabase activity check
 
 on:
   schedule:
-    - cron: '13 6 * * 1,4'
+    - cron: '13 6 * * *'
   workflow_dispatch:
 
 jobs:

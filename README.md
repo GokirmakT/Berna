@@ -47,7 +47,7 @@ değişkenlerine de ekleyin.
 
 ## Supabase etkinlik kontrolü
 
-GitHub Actions, Supabase'e haftada iki kez salt okunur bir istek gönderir.
+GitHub Actions, Supabase'e her gün salt okunur bir istek gönderir.
 Etkinleştirmek için GitHub deposunda **Settings > Secrets and variables >
 Actions** bölümüne şu repository secret'larını ekleyin:
 
