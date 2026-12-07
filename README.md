@@ -45,6 +45,21 @@ Canlı ortama dağıtırken `VITE_SUPABASE_URL` ve
 `VITE_SUPABASE_PUBLISHABLE_KEY` değerlerini hosting sağlayıcısının ortam
 değişkenlerine de ekleyin.
 
+## Supabase etkinlik kontrolü
+
+GitHub Actions, Supabase'e haftada iki kez salt okunur bir istek gönderir.
+Etkinleştirmek için GitHub deposunda **Settings > Secrets and variables >
+Actions** bölümüne şu repository secret'larını ekleyin:
+
+- `SUPABASE_URL`: Supabase proje URL'si
+- `SUPABASE_PUBLISHABLE_KEY`: Supabase publishable key
+
+İş akışını **Actions > Supabase activity check > Run workflow** üzerinden
+elle de çalıştırabilirsiniz. Bu kontrol yalnızca yazı tablosundan bir `id`
+okur; veri eklemez veya değiştirmez. Supabase Free planı düşük etkinlikte
+projeleri duraklatabilir ve bu isteklerin duraklatmayı önleyeceği garanti
+edilmez. Duraklamama garantisi için Supabase'in ücretli planını değerlendirin.
+
 ## Kontroller
 
 ```sh
